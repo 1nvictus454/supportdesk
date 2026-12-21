@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="rpFdHPoiMgGJwVcf3niw">
+    <mxGraphModel dx="2054" dy="1103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Оператор&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;Основной пользователь системы, регистрирует и решает обращения&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="320" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#8C8C8C;strokeColor=#6B6B6B;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Почтовая система&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;Рассылает уведомления на почту, забирает входящие письма&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1520" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Руководитель смены&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;Руководит операторами. Проспатривает отчеты, следит за SLA.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="580" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Клиент&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;div&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Обращается в техническую поддержку с проблемой&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="850" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-9" edge="1" parent="1" source="EVX-cDA_GhOTi_kI52Bl-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="EVX-cDA_GhOTi_kI52Bl-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="360" as="sourcePoint" />
+            <mxPoint x="740" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-10" connectable="0" parent="EVX-cDA_GhOTi_kI52Bl-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Пишет на адрес поддержки, получает ответы" vertex="1">
+          <mxGeometry relative="1" x="0.0367" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-11" edge="1" parent="1" source="EVX-cDA_GhOTi_kI52Bl-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.472;exitY=0.979;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="360" as="sourcePoint" />
+            <mxPoint x="740" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-12" connectable="0" parent="EVX-cDA_GhOTi_kI52Bl-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Назначает исполнителей, видит просрочки" vertex="1">
+          <mxGeometry relative="1" x="-0.1746" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-13" edge="1" parent="1" source="EVX-cDA_GhOTi_kI52Bl-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="690" y="360" as="sourcePoint" />
+            <mxPoint x="680" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-14" connectable="0" parent="EVX-cDA_GhOTi_kI52Bl-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Работает с обращениями" vertex="1">
+          <mxGeometry relative="1" x="0.0072" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-15" edge="1" parent="1" source="DR4QOUCNw4uFmnk3gm0B-12" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="EVX-cDA_GhOTi_kI52Bl-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="860" y="540" as="sourcePoint" />
+            <mxPoint x="940" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-16" connectable="0" parent="EVX-cDA_GhOTi_kI52Bl-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Забирает входящие письма, повторы писем&lt;div&gt;[SMTP, IMAP]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1713" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EVX-cDA_GhOTi_kI52Bl-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#444444;align=left;verticalAlign=top;spacingLeft=10;spacingTop=4;fontSize=13;fontColor=#444444;" value="&lt;b&gt;Supportdesk&lt;/b&gt;" vertex="1">
+          <mxGeometry height="600" width="880" x="240" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="FuDl4gIqBnFSed00XHGq-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Сервер&lt;/b&gt;&lt;br style=&quot;color: rgb(255, 255, 255);&quot;&gt;&lt;i style=&quot;color: rgb(255, 255, 255);&quot;&gt;[Контейнер: Python / FastAPI]&lt;/i&gt;&lt;div&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;span style=&quot;font-size:11px&quot;&gt;Принимает запросы, проверяет права и правила статусов, и считает срок ответа&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="480" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="FuDl4gIqBnFSed00XHGq-2" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;База данных&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Контейнер: PostgreSQL]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Обращения, клиентов, история статусов, переписка&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="220" x="850" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="FuDl4gIqBnFSed00XHGq-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Веб-интерфейс&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;[Контейнер: HTML, браузер]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Экраны операторов и руководителя смены&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="280" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;fontSize=12;" value="&lt;b&gt;Форма обращения&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;[Контейнер: HTML, браузер]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;Страница для клиентов: тема, описание, контакты&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="840" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-3" edge="1" parent="1" source="EVX-cDA_GhOTi_kI52Bl-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DR4QOUCNw4uFmnk3gm0B-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="964" y="260" as="sourcePoint" />
+            <mxPoint x="680" y="542" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-4" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Назначает исполнителей, видит просрочки" vertex="1">
+          <mxGeometry relative="1" x="-0.1746" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-6" edge="1" parent="1" source="DR4QOUCNw4uFmnk3gm0B-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="550" as="sourcePoint" />
+            <mxPoint x="820" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-8" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Отправляет обращение&lt;div&gt;[json https]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0384" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-7" edge="1" parent="1" source="FuDl4gIqBnFSed00XHGq-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="550" as="sourcePoint" />
+            <mxPoint x="820" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-9" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Запросы&lt;div&gt;[JSON HTTPS]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0826" y="4" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-10" edge="1" parent="1" source="FuDl4gIqBnFSed00XHGq-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="740" as="sourcePoint" />
+            <mxPoint x="820" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-11" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Читает и пишет&lt;div&gt;[SQL]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1294" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;fontSize=12;" value="&lt;div&gt;&lt;b&gt;Фоновый обработчик&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;[Контейнер: Phyton]&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Задачи по таймеру: контроль срока, автозакрытие, повтор писем, забор входящей почты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="840" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-13" edge="1" parent="1" source="DR4QOUCNw4uFmnk3gm0B-12" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="FuDl4gIqBnFSed00XHGq-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="720" as="sourcePoint" />
+            <mxPoint x="820" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-14" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Читает сроки, меняет статусы&lt;div&gt;[SQL]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0246" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-15" edge="1" parent="1" source="FuDl4gIqBnFSed00XHGq-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="EVX-cDA_GhOTi_kI52Bl-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0309" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="1080" />
+              <mxPoint x="1400" y="1080" />
+            </Array>
+            <mxPoint x="860" y="750" as="sourcePoint" />
+            <mxPoint x="910" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DR4QOUCNw4uFmnk3gm0B-16" connectable="0" parent="DR4QOUCNw4uFmnk3gm0B-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Отправляет ответы&lt;div&gt;[SMTP]&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.8028" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
